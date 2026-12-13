@@ -1,0 +1,9 @@
+name = "waline-blog"
+main = "index.js"
+compatibility_date = "2026-09-30"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "waline"
+database_id = "9eda958c-292e-45a1-abc6-a859f6667d68"
+migrations_dir = "node_modules/@waline/worker/migrations"
